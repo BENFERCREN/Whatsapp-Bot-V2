@@ -1,0 +1,107 @@
+{
+  "573223001719@c.us": {
+    "compras": [
+      {
+        "producto": "NETFLIX",
+        "nombreProducto": "NETFLIX",
+        "precio": "$13.000",
+        "fechaCompra": "2025-12-16T20:53:53.811Z",
+        "fechaVencimiento": "2026-01-15T20:53:53.811Z",
+        "duracion": 30,
+        "confirmada": false,
+        "entregada": false,
+        "notificadoRenovacion7dias": false,
+        "notificadoRenovacion3dias": false,
+        "notificadoRenovacion1dia": false
+      },
+      {
+        "producto": "NETFLIX",
+        "nombreProducto": "NETFLIX",
+        "precio": "$13.000",
+        "fechaCompra": "2025-12-16T20:58:14.563Z",
+        "fechaVencimiento": "2026-01-15T20:58:14.563Z",
+        "duracion": 30,
+        "confirmada": false,
+        "entregada": false,
+        "notificadoRenovacion7dias": false,
+        "notificadoRenovacion3dias": false,
+        "notificadoRenovacion1dia": false
+      },
+      {
+        "producto": "NETFLIX",
+        "nombreProducto": "NETFLIX",
+        "precio": "$13.000",
+        "fechaCompra": "2025-12-16T21:02:56.258Z",
+        "fechaVencimiento": "2026-01-15T21:02:56.258Z",
+        "duracion": 30,
+        "confirmada": false,
+        "entregada": false,
+        "notificadoRenovacion7dias": false,
+        "notificadoRenovacion3dias": false,
+        "notificadoRenovacion1dia": false
+      },
+      {
+        "producto": "NETFLIX",
+        "nombreProducto": "NETFLIX",
+        "precio": "$13.000",
+        "fechaCompra": "2025-12-16T21:13:53.350Z",
+        "fechaVencimiento": "2026-01-15T21:13:53.350Z",
+        "duracion": 30,
+        "confirmada": false,
+        "entregada": false,
+        "notificadoRenovacion7dias": false,
+        "notificadoRenovacion3dias": false,
+        "notificadoRenovacion1dia": false
+      },
+      {
+        "producto": "NETFLIX",
+        "nombreProducto": "NETFLIX",
+        "precio": "$13.000",
+        "fechaCompra": "2025-12-16T21:17:39.374Z",
+        "fechaVencimiento": "2026-01-15T21:17:39.374Z",
+        "duracion": 30,
+        "confirmada": true,
+        "entregada": true,
+        "notificadoRenovacion7dias": false,
+        "notificadoRenovacion3dias": false,
+        "notificadoRenovacion1dia": false,
+        "fechaEntrega": "2025-12-16T21:18:44.405Z"
+      },
+      {
+        "producto": "NETFLIX",
+        "nombreProducto": "NETFLIX",
+        "precio": "$13.000",
+        "fechaCompra": "2025-12-16T21:46:39.097Z",
+        "fechaVencimiento": "2026-01-15T21:46:39.097Z",
+        "duracion": 30,
+        "confirmada": false,
+        "entregada": false,
+        "notificadoRenovacion7dias": false,
+        "notificadoRenovacion3dias": false,
+        "notificadoRenovacion1dia": false
+      }
+    ],
+    "primeraCompra": null,
+    "ultimaInteraccion": "2025-12-16T21:46:38.598Z"
+  },
+  "573118661060@c.us": {
+    "compras": [
+      {
+        "producto": "NETFLIX",
+        "nombreProducto": "NETFLIX",
+        "precio": "$13.000",
+        "fechaCompra": "2025-12-16T21:46:38.130Z",
+        "fechaVencimiento": "2026-01-15T21:46:38.130Z",
+        "duracion": 30,
+        "confirmada": true,
+        "entregada": true,
+        "notificadoRenovacion7dias": false,
+        "notificadoRenovacion3dias": false,
+        "notificadoRenovacion1dia": false,
+        "fechaEntrega": "2025-12-16T21:47:21.575Z"
+      }
+    ],
+    "primeraCompra": null,
+    "ultimaInteraccion": "2025-12-16T21:46:37.621Z"
+  }
+}

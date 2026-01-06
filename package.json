@@ -1,0 +1,36 @@
+{
+  "name": "bot-testing",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp Multiplay - Producción",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "cross-env NODE_ENV=development nodemon bot.js",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:start:dev": "pm2 start ecosystem.config.js --env development",
+    "pm2:stop": "pm2 stop multiplay-bot",
+    "pm2:restart": "pm2 restart multiplay-bot",
+    "pm2:delete": "pm2 delete multiplay-bot",
+    "pm2:logs": "pm2 logs multiplay-bot --lines 100",
+    "pm2:monit": "pm2 monit",
+    "pm2:status": "pm2 status",
+    "backup": "node scripts/backup.js",
+    "test": "echo \"✅ No tests configured\" && exit 0"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "googleapis": "^169.0.0",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.34.2"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "nodemon": "^3.1.11"
+  }
+}

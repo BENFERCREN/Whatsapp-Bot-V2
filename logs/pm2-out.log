@@ -1,0 +1,464 @@
+2025-12-16 15:43:53: [dotenv@17.2.3] injecting env (12) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+2025-12-16 15:43:54: [dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+2025-12-16 15:43:55: [36m[INFO][0m 3:43:55 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:43:55: [36m[INFO][0m 3:43:55 p. m. - 🚀 INICIANDO BOT MULTIPLAY MULTIMARCA
+2025-12-16 15:43:55: [36m[INFO][0m 3:43:55 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:43:55: [36m[INFO][0m 3:43:55 p. m. - 🧠 IA activada
+2025-12-16 15:43:55: [36m[INFO][0m 3:43:55 p. m. - 📁 Historial activado
+2025-12-16 15:43:55: [36m[INFO][0m 3:43:55 p. m. - 🔔 Notificaciones activadas
+2025-12-16 15:43:55: [36m[INFO][0m 3:43:55 p. m. - 🔄 Recuperación ventas activada
+2025-12-16 15:43:55: [36m[INFO][0m 3:43:55 p. m. - ⏰ Auto-respuestas fuera horario activadas
+2025-12-16 15:43:55: [36m[INFO][0m 3:43:55 p. m. - 📊 Google Sheets preparado
+2025-12-16 15:43:55: [36m[INFO][0m 3:43:55 p. m. - 🔒 Rate limiting activado
+2025-12-16 15:43:55: [36m[INFO][0m 3:43:55 p. m. - 🏥 Health monitoring activado
+2025-12-16 15:43:55: [36m[INFO][0m 3:43:55 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:43:55: [36m[INFO][0m 3:43:55 p. m. - ⏳ Esperando código QR...
+2025-12-16 15:43:55: [36m[INFO][0m 3:43:55 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:43:58: [36m[INFO][0m 3:43:58 p. m. - ⏳ Cargando WhatsApp Web: 100%
+2025-12-16 15:43:58: [32m[SUCCESS][0m 3:43:58 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:43:58: [32m[SUCCESS][0m 3:43:58 p. m. - ✅ BOT MULTIPLAY INICIADO Y CONECTADO
+2025-12-16 15:43:58: [32m[SUCCESS][0m 3:43:58 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:43:58: [36m[INFO][0m 3:43:58 p. m. - Base de datos cargada {"clientes":0}
+2025-12-16 15:43:58: [36m[INFO][0m 3:43:58 p. m. - 💾 Base de datos: ✅ OK
+2025-12-16 15:43:58: [32m[SUCCESS][0m 3:43:58 p. m. - Google Sheets conectado exitosamente
+2025-12-16 15:43:58: [36m[INFO][0m 3:43:58 p. m. - 📊 Google Sheets: ✅ Conectado
+2025-12-16 15:43:58: [36m[INFO][0m 3:43:58 p. m. - 👥 Clientes registrados: 0
+2025-12-16 15:43:58: [36m[INFO][0m 3:43:58 p. m. - 📦 Total compras: 0
+2025-12-16 15:43:58: [36m[INFO][0m 3:43:58 p. m. - ✅ Confirmadas: 0
+2025-12-16 15:43:58: [36m[INFO][0m 3:43:58 p. m. - ⏳ Pendientes: undefined
+2025-12-16 15:43:58: [36m[INFO][0m 3:43:58 p. m. - 💰 Ingresos totales: $undefined
+2025-12-16 15:43:58: [36m[INFO][0m 3:43:58 p. m. - 🔧 Productos disponibles: 27
+2025-12-16 15:43:58: [36m[INFO][0m 3:43:58 p. m. - 👑 Administradores: 3
+2025-12-16 15:43:58: [36m[INFO][0m 3:43:58 p. m. - ⏰ Horario: 8:00 - 22:00
+2025-12-16 15:43:58: [36m[INFO][0m 3:43:58 p. m. - 🌍 Ambiente: PRODUCTION
+2025-12-16 15:43:58: [32m[SUCCESS][0m 3:43:58 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:43:58: [32m[SUCCESS][0m 3:43:58 p. m. - 🚀 SISTEMA OPERATIVO AL 100%
+2025-12-16 15:43:58: [32m[SUCCESS][0m 3:43:58 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:47:12: [36m[INFO][0m 3:47:12 p. m. - 📩 Mensaje {"from":"573118661060@c....","texto":"hola"}
+2025-12-16 15:47:16: [31m[ERROR][0m 3:47:16 p. m. - Error registrado en health {"error":"databaseService.actualizarUltimaInteraccion is not a function"}
+2025-12-16 15:47:16: [31m[ERROR][0m 3:47:16 p. m. - Error procesando mensaje {"error":"databaseService.actualizarUltimaInteraccion is not a function"}
+2025-12-16 15:51:45: [dotenv@17.2.3] injecting env (12) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+2025-12-16 15:51:45: [dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+2025-12-16 15:51:47: [36m[INFO][0m 3:51:47 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:51:47: [36m[INFO][0m 3:51:47 p. m. - 🚀 INICIANDO BOT MULTIPLAY MULTIMARCA
+2025-12-16 15:51:47: [36m[INFO][0m 3:51:47 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:51:47: [36m[INFO][0m 3:51:47 p. m. - 🧠 IA activada
+2025-12-16 15:51:47: [36m[INFO][0m 3:51:47 p. m. - 📁 Historial activado
+2025-12-16 15:51:47: [36m[INFO][0m 3:51:47 p. m. - 🔔 Notificaciones activadas
+2025-12-16 15:51:47: [36m[INFO][0m 3:51:47 p. m. - 🔄 Recuperación ventas activada
+2025-12-16 15:51:47: [36m[INFO][0m 3:51:47 p. m. - ⏰ Auto-respuestas fuera horario activadas
+2025-12-16 15:51:47: [36m[INFO][0m 3:51:47 p. m. - 📊 Google Sheets preparado
+2025-12-16 15:51:47: [36m[INFO][0m 3:51:47 p. m. - 🔒 Rate limiting activado
+2025-12-16 15:51:47: [36m[INFO][0m 3:51:47 p. m. - 🏥 Health monitoring activado
+2025-12-16 15:51:47: [36m[INFO][0m 3:51:47 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:51:47: [36m[INFO][0m 3:51:47 p. m. - ⏳ Esperando código QR...
+2025-12-16 15:51:47: [36m[INFO][0m 3:51:47 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:51:50: [36m[INFO][0m 3:51:50 p. m. - ⏳ Cargando WhatsApp Web: 100%
+2025-12-16 15:51:50: [32m[SUCCESS][0m 3:51:50 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:51:50: [32m[SUCCESS][0m 3:51:50 p. m. - ✅ BOT MULTIPLAY INICIADO Y CONECTADO
+2025-12-16 15:51:50: [32m[SUCCESS][0m 3:51:50 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:51:50: [36m[INFO][0m 3:51:50 p. m. - Base de datos cargada {"clientes":0}
+2025-12-16 15:51:50: [36m[INFO][0m 3:51:50 p. m. - 💾 Base de datos: ✅ OK
+2025-12-16 15:51:50: [32m[SUCCESS][0m 3:51:50 p. m. - Google Sheets conectado exitosamente
+2025-12-16 15:51:50: [36m[INFO][0m 3:51:50 p. m. - 📊 Google Sheets: ✅ Conectado
+2025-12-16 15:51:50: [36m[INFO][0m 3:51:50 p. m. - 👥 Clientes registrados: 0
+2025-12-16 15:51:50: [36m[INFO][0m 3:51:50 p. m. - 📦 Total compras: 0
+2025-12-16 15:51:50: [36m[INFO][0m 3:51:50 p. m. - ✅ Confirmadas: 0
+2025-12-16 15:51:50: [36m[INFO][0m 3:51:50 p. m. - ⏳ Pendientes: undefined
+2025-12-16 15:51:50: [36m[INFO][0m 3:51:50 p. m. - 💰 Ingresos totales: $undefined
+2025-12-16 15:51:50: [36m[INFO][0m 3:51:50 p. m. - 🔧 Productos disponibles: 27
+2025-12-16 15:51:50: [36m[INFO][0m 3:51:50 p. m. - 👑 Administradores: 3
+2025-12-16 15:51:50: [36m[INFO][0m 3:51:50 p. m. - ⏰ Horario: 8:00 - 22:00
+2025-12-16 15:51:50: [36m[INFO][0m 3:51:50 p. m. - 🌍 Ambiente: PRODUCTION
+2025-12-16 15:51:50: [32m[SUCCESS][0m 3:51:50 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:51:50: [32m[SUCCESS][0m 3:51:50 p. m. - 🚀 SISTEMA OPERATIVO AL 100%
+2025-12-16 15:51:50: [32m[SUCCESS][0m 3:51:50 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:52:39: [36m[INFO][0m 3:52:39 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Estadísticas"}
+2025-12-16 15:52:39: [33m[WARN][0m 3:52:39 p. m. - Comando admin no reconocido {"cmd":"estadísticas"}
+2025-12-16 15:52:51: [36m[INFO][0m 3:52:51 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Horario"}
+2025-12-16 15:53:01: [36m[INFO][0m 3:53:01 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Estadisticas"}
+2025-12-16 15:53:10: [36m[INFO][0m 3:53:10 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"hola"}
+2025-12-16 15:53:32: [36m[INFO][0m 3:53:32 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"netflix"}
+2025-12-16 15:53:48: [36m[INFO][0m 3:53:48 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"si"}
+2025-12-16 15:53:53: [36m[INFO][0m 3:53:53 p. m. - Compra registrada {"cliente":"573223001719@c.us","producto":"NETFLIX","confirmada":false}
+2025-12-16 15:53:53: [31m[ERROR][0m 3:53:53 p. m. - Error en notificación a admin {"error":"Evaluation failed: TypeError: window.Store.ContactMethods.getIsMyContact is not a function\n    at window.WWebJS.getContactModel (pptr://__puppeteer_evaluation_script__:632:55)\n    at window.WWebJS.getContact (pptr://__puppeteer_evaluation_script__:654:30)"}
+2025-12-16 15:54:00: [33m[WARN][0m 3:54:00 p. m. - Texto inválido recibido {"from":"573223001719@c...."}
+2025-12-16 15:54:17: [33m[WARN][0m 3:54:17 p. m. - Texto inválido recibido {"from":"573223001719@c...."}
+2025-12-16 15:57:29: [dotenv@17.2.3] injecting env (12) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+2025-12-16 15:57:30: [dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+2025-12-16 15:57:31: [36m[INFO][0m 3:57:31 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:57:31: [36m[INFO][0m 3:57:31 p. m. - 🚀 INICIANDO BOT MULTIPLAY MULTIMARCA
+2025-12-16 15:57:31: [36m[INFO][0m 3:57:31 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:57:31: [36m[INFO][0m 3:57:31 p. m. - 🧠 IA activada
+2025-12-16 15:57:31: [36m[INFO][0m 3:57:31 p. m. - 📁 Historial activado
+2025-12-16 15:57:31: [36m[INFO][0m 3:57:31 p. m. - 🔔 Notificaciones activadas
+2025-12-16 15:57:31: [36m[INFO][0m 3:57:31 p. m. - 🔄 Recuperación ventas activada
+2025-12-16 15:57:31: [36m[INFO][0m 3:57:31 p. m. - ⏰ Auto-respuestas fuera horario activadas
+2025-12-16 15:57:31: [36m[INFO][0m 3:57:31 p. m. - 📊 Google Sheets preparado
+2025-12-16 15:57:31: [36m[INFO][0m 3:57:31 p. m. - 🔒 Rate limiting activado
+2025-12-16 15:57:31: [36m[INFO][0m 3:57:31 p. m. - 🏥 Health monitoring activado
+2025-12-16 15:57:31: [36m[INFO][0m 3:57:31 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:57:31: [36m[INFO][0m 3:57:31 p. m. - ⏳ Esperando código QR...
+2025-12-16 15:57:31: [36m[INFO][0m 3:57:31 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:57:34: [36m[INFO][0m 3:57:34 p. m. - ⏳ Cargando WhatsApp Web: 100%
+2025-12-16 15:57:35: [32m[SUCCESS][0m 3:57:35 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:57:35: [32m[SUCCESS][0m 3:57:35 p. m. - ✅ BOT MULTIPLAY INICIADO Y CONECTADO
+2025-12-16 15:57:35: [32m[SUCCESS][0m 3:57:35 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:57:35: [36m[INFO][0m 3:57:35 p. m. - Base de datos cargada {"clientes":1}
+2025-12-16 15:57:35: [36m[INFO][0m 3:57:35 p. m. - 💾 Base de datos: ✅ OK
+2025-12-16 15:57:35: [32m[SUCCESS][0m 3:57:35 p. m. - Google Sheets conectado exitosamente
+2025-12-16 15:57:35: [36m[INFO][0m 3:57:35 p. m. - 📊 Google Sheets: ✅ Conectado
+2025-12-16 15:57:35: [36m[INFO][0m 3:57:35 p. m. - 👥 Clientes registrados: 1
+2025-12-16 15:57:35: [36m[INFO][0m 3:57:35 p. m. - 📦 Total compras: 1
+2025-12-16 15:57:35: [36m[INFO][0m 3:57:35 p. m. - ✅ Confirmadas: 0
+2025-12-16 15:57:35: [36m[INFO][0m 3:57:35 p. m. - ⏳ Pendientes: undefined
+2025-12-16 15:57:35: [36m[INFO][0m 3:57:35 p. m. - 💰 Ingresos totales: $undefined
+2025-12-16 15:57:35: [36m[INFO][0m 3:57:35 p. m. - 🔧 Productos disponibles: 27
+2025-12-16 15:57:35: [36m[INFO][0m 3:57:35 p. m. - 👑 Administradores: 3
+2025-12-16 15:57:35: [36m[INFO][0m 3:57:35 p. m. - ⏰ Horario: 8:00 - 22:00
+2025-12-16 15:57:35: [36m[INFO][0m 3:57:35 p. m. - 🌍 Ambiente: PRODUCTION
+2025-12-16 15:57:35: [32m[SUCCESS][0m 3:57:35 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:57:35: [32m[SUCCESS][0m 3:57:35 p. m. - 🚀 SISTEMA OPERATIVO AL 100%
+2025-12-16 15:57:35: [32m[SUCCESS][0m 3:57:35 p. m. - ══════════════════════════════════════════════════
+2025-12-16 15:57:51: [36m[INFO][0m 3:57:51 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"hola"}
+2025-12-16 15:58:01: [36m[INFO][0m 3:58:01 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"netflix"}
+2025-12-16 15:58:10: [36m[INFO][0m 3:58:10 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"si"}
+2025-12-16 15:58:14: [36m[INFO][0m 3:58:14 p. m. - Compra registrada {"cliente":"573223001719@c.us","producto":"NETFLIX","confirmada":false}
+2025-12-16 15:58:14: [33m[WARN][0m 3:58:14 p. m. - Error notificando admin {"error":"Evaluation failed: Error: No LID for user\n    at new Error (<anonymous>:6:31)\n    at s (https://static.whatsapp.net/rsrc.php/v4/yw/r/WePnQCABwpA.js:77:180)\n    at Object._ [as toUserLidOrThrow] (https://static.whatsapp.net/rsrc.php/v4/yN/r/MkEyI_9rC8h.js:753:920)\n    at Object.<anonymous> (https://static.whatsapp.net/rsrc.php/v4iAM04/ye/l/es_LA-j/RczLUdT_iYD.js:1561:1493)\n    at Generator.next (<anonymous>)\n    at l (https://static.whatsapp.net/rsrc.php/v4/yw/r/WePnQCABwpA.js:107:125)\n    at i (https://static.whatsapp.net/rsrc.php/v4/yw/r/WePnQCABwpA.js:107:349)"}
+2025-12-16 15:58:19: [33m[WARN][0m 3:58:19 p. m. - Texto inválido recibido {"from":"573223001719@c...."}
+2025-12-16 15:58:24: [33m[WARN][0m 3:58:24 p. m. - Texto inválido recibido {"from":"573223001719@c...."}
+2025-12-16 16:00:56: [36m[INFO][0m 4:00:56 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Whoiam"}
+2025-12-16 16:00:56: [33m[WARN][0m 4:00:56 p. m. - Comando admin no reconocido {"cmd":"whoiam"}
+2025-12-16 16:01:08: [36m[INFO][0m 4:01:08 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Whoaim"}
+2025-12-16 16:01:08: [33m[WARN][0m 4:01:08 p. m. - Comando admin no reconocido {"cmd":"whoaim"}
+2025-12-16 16:01:23: [36m[INFO][0m 4:01:23 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"WHOAMI"}
+2025-12-16 16:02:13: [dotenv@17.2.3] injecting env (12) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+2025-12-16 16:02:14: [dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+2025-12-16 16:02:15: [36m[INFO][0m 4:02:15 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:02:15: [36m[INFO][0m 4:02:15 p. m. - 🚀 INICIANDO BOT MULTIPLAY MULTIMARCA
+2025-12-16 16:02:15: [36m[INFO][0m 4:02:15 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:02:15: [36m[INFO][0m 4:02:15 p. m. - 🧠 IA activada
+2025-12-16 16:02:15: [36m[INFO][0m 4:02:15 p. m. - 📁 Historial activado
+2025-12-16 16:02:15: [36m[INFO][0m 4:02:15 p. m. - 🔔 Notificaciones activadas
+2025-12-16 16:02:15: [36m[INFO][0m 4:02:15 p. m. - 🔄 Recuperación ventas activada
+2025-12-16 16:02:15: [36m[INFO][0m 4:02:15 p. m. - ⏰ Auto-respuestas fuera horario activadas
+2025-12-16 16:02:15: [36m[INFO][0m 4:02:15 p. m. - 📊 Google Sheets preparado
+2025-12-16 16:02:15: [36m[INFO][0m 4:02:15 p. m. - 🔒 Rate limiting activado
+2025-12-16 16:02:15: [36m[INFO][0m 4:02:15 p. m. - 🏥 Health monitoring activado
+2025-12-16 16:02:15: [36m[INFO][0m 4:02:15 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:02:15: [36m[INFO][0m 4:02:15 p. m. - ⏳ Esperando código QR...
+2025-12-16 16:02:15: [36m[INFO][0m 4:02:15 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:02:18: [36m[INFO][0m 4:02:18 p. m. - ⏳ Cargando WhatsApp Web: 100%
+2025-12-16 16:02:19: [32m[SUCCESS][0m 4:02:19 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:02:19: [32m[SUCCESS][0m 4:02:19 p. m. - ✅ BOT MULTIPLAY INICIADO Y CONECTADO
+2025-12-16 16:02:19: [32m[SUCCESS][0m 4:02:19 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:02:19: [36m[INFO][0m 4:02:19 p. m. - Base de datos cargada {"clientes":1}
+2025-12-16 16:02:19: [36m[INFO][0m 4:02:19 p. m. - 💾 Base de datos: ✅ OK
+2025-12-16 16:02:19: [32m[SUCCESS][0m 4:02:19 p. m. - Google Sheets conectado exitosamente
+2025-12-16 16:02:19: [36m[INFO][0m 4:02:19 p. m. - 📊 Google Sheets: ✅ Conectado
+2025-12-16 16:02:19: [36m[INFO][0m 4:02:19 p. m. - 👥 Clientes registrados: 1
+2025-12-16 16:02:19: [36m[INFO][0m 4:02:19 p. m. - 📦 Total compras: 2
+2025-12-16 16:02:19: [36m[INFO][0m 4:02:19 p. m. - ✅ Confirmadas: 0
+2025-12-16 16:02:19: [36m[INFO][0m 4:02:19 p. m. - ⏳ Pendientes: undefined
+2025-12-16 16:02:19: [36m[INFO][0m 4:02:19 p. m. - 💰 Ingresos totales: $undefined
+2025-12-16 16:02:19: [36m[INFO][0m 4:02:19 p. m. - 🔧 Productos disponibles: 27
+2025-12-16 16:02:19: [36m[INFO][0m 4:02:19 p. m. - 👑 Administradores: 1
+2025-12-16 16:02:19: [36m[INFO][0m 4:02:19 p. m. - ⏰ Horario: 8:00 - 22:00
+2025-12-16 16:02:19: [36m[INFO][0m 4:02:19 p. m. - 🌍 Ambiente: PRODUCTION
+2025-12-16 16:02:19: [32m[SUCCESS][0m 4:02:19 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:02:19: [32m[SUCCESS][0m 4:02:19 p. m. - 🚀 SISTEMA OPERATIVO AL 100%
+2025-12-16 16:02:19: [32m[SUCCESS][0m 4:02:19 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:02:34: [36m[INFO][0m 4:02:34 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"Hola"}
+2025-12-16 16:02:43: [36m[INFO][0m 4:02:43 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"netflix"}
+2025-12-16 16:02:51: [36m[INFO][0m 4:02:51 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"si"}
+2025-12-16 16:02:56: [36m[INFO][0m 4:02:56 p. m. - Compra registrada {"cliente":"573223001719@c.us","producto":"NETFLIX","confirmada":false}
+2025-12-16 16:03:02: [33m[WARN][0m 4:03:02 p. m. - Texto inválido recibido {"from":"573223001719@c...."}
+2025-12-16 16:03:13: [33m[WARN][0m 4:03:13 p. m. - Texto inválido recibido {"from":"573223001719@c...."}
+2025-12-16 16:03:17: [36m[INFO][0m 4:03:17 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"nop"}
+2025-12-16 16:04:08: [36m[INFO][0m 4:04:08 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Pendientes"}
+2025-12-16 16:10:46: [dotenv@17.2.3] injecting env (12) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+2025-12-16 16:10:46: [dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+2025-12-16 16:10:47: [36m[INFO][0m 4:10:47 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:10:47: [36m[INFO][0m 4:10:47 p. m. - 🚀 INICIANDO BOT MULTIPLAY MULTIMARCA
+2025-12-16 16:10:47: [36m[INFO][0m 4:10:47 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:10:47: [36m[INFO][0m 4:10:47 p. m. - 🧠 IA activada
+2025-12-16 16:10:47: [36m[INFO][0m 4:10:47 p. m. - 📁 Historial activado
+2025-12-16 16:10:47: [36m[INFO][0m 4:10:47 p. m. - 🔔 Notificaciones activadas
+2025-12-16 16:10:47: [36m[INFO][0m 4:10:47 p. m. - 🔄 Recuperación ventas activada
+2025-12-16 16:10:47: [36m[INFO][0m 4:10:47 p. m. - ⏰ Auto-respuestas fuera horario activadas
+2025-12-16 16:10:47: [36m[INFO][0m 4:10:47 p. m. - 📊 Google Sheets preparado
+2025-12-16 16:10:47: [36m[INFO][0m 4:10:47 p. m. - 🔒 Rate limiting activado
+2025-12-16 16:10:47: [36m[INFO][0m 4:10:47 p. m. - 🏥 Health monitoring activado
+2025-12-16 16:10:47: [36m[INFO][0m 4:10:47 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:10:47: [36m[INFO][0m 4:10:47 p. m. - ⏳ Esperando código QR...
+2025-12-16 16:10:47: [36m[INFO][0m 4:10:47 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:10:50: [36m[INFO][0m 4:10:50 p. m. - ⏳ Cargando WhatsApp Web: 100%
+2025-12-16 16:10:51: [32m[SUCCESS][0m 4:10:51 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:10:51: [32m[SUCCESS][0m 4:10:51 p. m. - ✅ BOT MULTIPLAY INICIADO Y CONECTADO
+2025-12-16 16:10:51: [32m[SUCCESS][0m 4:10:51 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:10:51: [36m[INFO][0m 4:10:51 p. m. - Base de datos cargada {"clientes":1}
+2025-12-16 16:10:51: [36m[INFO][0m 4:10:51 p. m. - 💾 Base de datos: ✅ OK
+2025-12-16 16:10:51: [32m[SUCCESS][0m 4:10:51 p. m. - Google Sheets conectado exitosamente
+2025-12-16 16:10:51: [36m[INFO][0m 4:10:51 p. m. - 📊 Google Sheets: ✅ Conectado
+2025-12-16 16:10:51: [36m[INFO][0m 4:10:51 p. m. - 👥 Clientes registrados: 1
+2025-12-16 16:10:51: [36m[INFO][0m 4:10:51 p. m. - 📦 Total compras: 3
+2025-12-16 16:10:51: [36m[INFO][0m 4:10:51 p. m. - ✅ Confirmadas: 0
+2025-12-16 16:10:51: [36m[INFO][0m 4:10:51 p. m. - ⏳ Pendientes: undefined
+2025-12-16 16:10:51: [36m[INFO][0m 4:10:51 p. m. - 💰 Ingresos totales: $undefined
+2025-12-16 16:10:51: [36m[INFO][0m 4:10:51 p. m. - 🔧 Productos disponibles: 27
+2025-12-16 16:10:51: [36m[INFO][0m 4:10:51 p. m. - 👑 Administradores: 1
+2025-12-16 16:10:51: [36m[INFO][0m 4:10:51 p. m. - ⏰ Horario: 8:00 - 22:00
+2025-12-16 16:10:51: [36m[INFO][0m 4:10:51 p. m. - 🌍 Ambiente: PRODUCTION
+2025-12-16 16:10:51: [32m[SUCCESS][0m 4:10:51 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:10:51: [32m[SUCCESS][0m 4:10:51 p. m. - 🚀 SISTEMA OPERATIVO AL 100%
+2025-12-16 16:10:51: [32m[SUCCESS][0m 4:10:51 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:13:22: [36m[INFO][0m 4:13:22 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"holw"}
+2025-12-16 16:13:32: [36m[INFO][0m 4:13:32 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"Menu"}
+2025-12-16 16:13:42: [36m[INFO][0m 4:13:42 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"netflix"}
+2025-12-16 16:13:48: [36m[INFO][0m 4:13:48 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"si"}
+2025-12-16 16:13:53: [36m[INFO][0m 4:13:53 p. m. - Compra registrada {"cliente":"573223001719@c.us","producto":"NETFLIX","confirmada":false}
+2025-12-16 16:14:00: [36m[INFO][0m 4:14:00 p. m. - 📸 Comprobante recibido {"from":"573223001719@c...."}
+2025-12-16 16:14:01: [31m[ERROR][0m 4:14:01 p. m. - Error notificando comprobante {"error":"Evaluation failed: TypeError: window.Store.ContactMethods.getIsMyContact is not a function\n    at window.WWebJS.getContactModel (pptr://__puppeteer_evaluation_script__:632:55)\n    at window.WWebJS.getContact (pptr://__puppeteer_evaluation_script__:654:30)"}
+2025-12-16 16:14:10: [36m[INFO][0m 4:14:10 p. m. - 📸 Comprobante recibido {"from":"573223001719@c...."}
+2025-12-16 16:14:10: [31m[ERROR][0m 4:14:10 p. m. - Error notificando comprobante {"error":"Evaluation failed: TypeError: window.Store.ContactMethods.getIsMyContact is not a function\n    at window.WWebJS.getContactModel (pptr://__puppeteer_evaluation_script__:632:55)\n    at window.WWebJS.getContact (pptr://__puppeteer_evaluation_script__:654:30)"}
+2025-12-16 16:14:19: [36m[INFO][0m 4:14:19 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Pendientes"}
+2025-12-16 16:16:37: [dotenv@17.2.3] injecting env (12) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+2025-12-16 16:16:37: [dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+2025-12-16 16:16:39: [36m[INFO][0m 4:16:39 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:16:39: [36m[INFO][0m 4:16:39 p. m. - 🚀 INICIANDO BOT MULTIPLAY MULTIMARCA
+2025-12-16 16:16:39: [36m[INFO][0m 4:16:39 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:16:39: [36m[INFO][0m 4:16:39 p. m. - 🧠 IA activada
+2025-12-16 16:16:39: [36m[INFO][0m 4:16:39 p. m. - 📁 Historial activado
+2025-12-16 16:16:39: [36m[INFO][0m 4:16:39 p. m. - 🔔 Notificaciones activadas
+2025-12-16 16:16:39: [36m[INFO][0m 4:16:39 p. m. - 🔄 Recuperación ventas activada
+2025-12-16 16:16:39: [36m[INFO][0m 4:16:39 p. m. - ⏰ Auto-respuestas fuera horario activadas
+2025-12-16 16:16:39: [36m[INFO][0m 4:16:39 p. m. - 📊 Google Sheets preparado
+2025-12-16 16:16:39: [36m[INFO][0m 4:16:39 p. m. - 🔒 Rate limiting activado
+2025-12-16 16:16:39: [36m[INFO][0m 4:16:39 p. m. - 🏥 Health monitoring activado
+2025-12-16 16:16:39: [36m[INFO][0m 4:16:39 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:16:39: [36m[INFO][0m 4:16:39 p. m. - ⏳ Esperando código QR...
+2025-12-16 16:16:39: [36m[INFO][0m 4:16:39 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:16:41: [36m[INFO][0m 4:16:41 p. m. - ⏳ Cargando WhatsApp Web: 100%
+2025-12-16 16:16:42: [32m[SUCCESS][0m 4:16:42 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:16:42: [32m[SUCCESS][0m 4:16:42 p. m. - ✅ BOT MULTIPLAY INICIADO Y CONECTADO
+2025-12-16 16:16:42: [32m[SUCCESS][0m 4:16:42 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:16:42: [36m[INFO][0m 4:16:42 p. m. - Base de datos cargada {"clientes":1}
+2025-12-16 16:16:42: [36m[INFO][0m 4:16:42 p. m. - 💾 Base de datos: ✅ OK
+2025-12-16 16:16:42: [32m[SUCCESS][0m 4:16:42 p. m. - Google Sheets conectado exitosamente
+2025-12-16 16:16:42: [36m[INFO][0m 4:16:42 p. m. - 📊 Google Sheets: ✅ Conectado
+2025-12-16 16:16:42: [36m[INFO][0m 4:16:42 p. m. - 👥 Clientes registrados: 1
+2025-12-16 16:16:42: [36m[INFO][0m 4:16:42 p. m. - 📦 Total compras: 4
+2025-12-16 16:16:42: [36m[INFO][0m 4:16:42 p. m. - ✅ Confirmadas: 0
+2025-12-16 16:16:42: [36m[INFO][0m 4:16:42 p. m. - ⏳ Pendientes: undefined
+2025-12-16 16:16:42: [36m[INFO][0m 4:16:42 p. m. - 💰 Ingresos totales: $undefined
+2025-12-16 16:16:42: [36m[INFO][0m 4:16:42 p. m. - 🔧 Productos disponibles: 27
+2025-12-16 16:16:42: [36m[INFO][0m 4:16:42 p. m. - 👑 Administradores: 1
+2025-12-16 16:16:42: [36m[INFO][0m 4:16:42 p. m. - ⏰ Horario: 8:00 - 22:00
+2025-12-16 16:16:42: [36m[INFO][0m 4:16:42 p. m. - 🌍 Ambiente: PRODUCTION
+2025-12-16 16:16:42: [32m[SUCCESS][0m 4:16:42 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:16:42: [32m[SUCCESS][0m 4:16:42 p. m. - 🚀 SISTEMA OPERATIVO AL 100%
+2025-12-16 16:16:42: [32m[SUCCESS][0m 4:16:42 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:16:57: [36m[INFO][0m 4:16:57 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"hola"}
+2025-12-16 16:17:27: [36m[INFO][0m 4:17:27 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"netflix"}
+2025-12-16 16:17:34: [36m[INFO][0m 4:17:34 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"si"}
+2025-12-16 16:17:39: [36m[INFO][0m 4:17:39 p. m. - Compra registrada {"cliente":"573223001719@c.us","producto":"NETFLIX","confirmada":false}
+2025-12-16 16:17:46: [36m[INFO][0m 4:17:46 p. m. - 📸 Comprobante recibido {"from":"573223001719@c...."}
+2025-12-16 16:17:51: [36m[INFO][0m 4:17:51 p. m. - 📸 Comprobante recibido {"from":"573223001719@c...."}
+2025-12-16 16:18:09: [36m[INFO][0m 4:18:09 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Pendientes"}
+2025-12-16 16:18:44: [36m[INFO][0m 4:18:44 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"CONFIRMAR 3223001719"}
+2025-12-16 16:18:44: [36m[INFO][0m 4:18:44 p. m. - Compra confirmada {"cliente":"573223001719@c.us","producto":"NETFLIX"}
+2025-12-16 16:18:44: [32m[SUCCESS][0m 4:18:44 p. m. - Entrega confirmada {"producto":"Producto no identificado"}
+2025-12-16 16:19:31: [36m[INFO][0m 4:19:31 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Ayuda"}
+2025-12-16 16:19:42: [36m[INFO][0m 4:19:42 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Exportar"}
+2025-12-16 16:19:49: [36m[INFO][0m 4:19:49 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Reporte"}
+2025-12-16 16:40:05: [dotenv@17.2.3] injecting env (12) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+2025-12-16 16:40:06: [dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+2025-12-16 16:40:07: [36m[INFO][0m 4:40:07 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:40:07: [36m[INFO][0m 4:40:07 p. m. - 🚀 INICIANDO BOT MULTIPLAY MULTIMARCA
+2025-12-16 16:40:07: [36m[INFO][0m 4:40:07 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:40:07: [36m[INFO][0m 4:40:07 p. m. - 🧠 IA activada
+2025-12-16 16:40:07: [36m[INFO][0m 4:40:07 p. m. - 📝 Historial activado
+2025-12-16 16:40:07: [36m[INFO][0m 4:40:07 p. m. - 🔔 Notificaciones activadas
+2025-12-16 16:40:07: [36m[INFO][0m 4:40:07 p. m. - 🔄 Recuperación ventas activada
+2025-12-16 16:40:07: [36m[INFO][0m 4:40:07 p. m. - ⏰ Auto-respuestas fuera horario activadas
+2025-12-16 16:40:07: [36m[INFO][0m 4:40:07 p. m. - 📊 Google Sheets preparado
+2025-12-16 16:40:07: [36m[INFO][0m 4:40:07 p. m. - 🔒 Rate limiting activado
+2025-12-16 16:40:07: [36m[INFO][0m 4:40:07 p. m. - 🏥 Health monitoring activado
+2025-12-16 16:40:07: [36m[INFO][0m 4:40:07 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:40:07: [36m[INFO][0m 4:40:07 p. m. - ⏳ Esperando código QR...
+2025-12-16 16:40:07: [36m[INFO][0m 4:40:07 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:40:13: [36m[INFO][0m 4:40:13 p. m. - ⏳ Cargando WhatsApp Web: 100%
+2025-12-16 16:40:13: [32m[SUCCESS][0m 4:40:13 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:40:13: [32m[SUCCESS][0m 4:40:13 p. m. - ✅ BOT MULTIPLAY INICIADO Y CONECTADO
+2025-12-16 16:40:13: [32m[SUCCESS][0m 4:40:13 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:40:13: [36m[INFO][0m 4:40:13 p. m. - Base de datos cargada {"clientes":1}
+2025-12-16 16:40:13: [36m[INFO][0m 4:40:13 p. m. - 💾 Base de datos: ✅ OK
+2025-12-16 16:40:13: [32m[SUCCESS][0m 4:40:13 p. m. - Google Sheets conectado exitosamente
+2025-12-16 16:40:13: [36m[INFO][0m 4:40:13 p. m. - 📊 Google Sheets: ✅ Conectado
+2025-12-16 16:40:13: [36m[INFO][0m 4:40:13 p. m. - 🔍 Validando productos...
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$9.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: APPLE
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$25.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: CANVAPRO
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$12.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: CHATGPT
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$13.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: CLAROVIDEO
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$9.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: CRUNCHYROLL
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$8.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: DEEZER
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$13.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: DGO
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$17.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: DISNEY
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$5.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: DUOLINGO
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$8.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: EMBY
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$10.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: EXPRESSVPN
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$9.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: FLUJOTV
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$9.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: HBOMAX
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$8.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: MUBI
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$13.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: NETFLIX
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$15.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: OFFICE365
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$20.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: ONLYFANS
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$9.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: PARAMOUNT
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$6.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: PORNHUB
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$9.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: PRIMEVIDEO
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$9.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: SPOTIFY
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$8.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: TIDAL
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$9.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: UNIVERSAL
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$8.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: VIKI
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$8.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: VIX
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$11.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: YOUTUBEX30
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - Producto inválido - precio inválido {"precio":"$20.000"}
+2025-12-16 16:40:13: [31m[ERROR][0m 4:40:13 p. m. - ❌ Producto inválido: YOUTUBEX90
+2025-12-16 16:40:13: [36m[INFO][0m 4:40:13 p. m. - ✅ Productos válidos: 0
+2025-12-16 16:40:13: [33m[WARN][0m 4:40:13 p. m. - ⚠️ Productos inválidos: 27
+2025-12-16 16:40:13: [36m[INFO][0m 4:40:13 p. m. - 👥 Clientes registrados: 1
+2025-12-16 16:40:13: [36m[INFO][0m 4:40:13 p. m. - 📦 Total compras: 5
+2025-12-16 16:40:13: [36m[INFO][0m 4:40:13 p. m. - ✅ Confirmadas: 1
+2025-12-16 16:40:13: [36m[INFO][0m 4:40:13 p. m. - ⏳ Pendientes: 4
+2025-12-16 16:40:13: [36m[INFO][0m 4:40:13 p. m. - 💰 Ingresos totales: 13.000
+2025-12-16 16:40:13: [36m[INFO][0m 4:40:13 p. m. - 🔧 Productos disponibles: 0
+2025-12-16 16:40:13: [36m[INFO][0m 4:40:13 p. m. - 👑 Administradores: 1
+2025-12-16 16:40:13: [36m[INFO][0m 4:40:13 p. m. - ⏰ Horario: 8:00 - 22:00
+2025-12-16 16:40:13: [36m[INFO][0m 4:40:13 p. m. - 🌍 Ambiente: PRODUCTION
+2025-12-16 16:40:13: [32m[SUCCESS][0m 4:40:13 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:40:13: [32m[SUCCESS][0m 4:40:13 p. m. - 🚀 SISTEMA OPERATIVO AL 100%
+2025-12-16 16:40:13: [32m[SUCCESS][0m 4:40:13 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:41:35: [dotenv@17.2.3] injecting env (12) from .env -- tip: ⚙️  override existing env vars with { override: true }
+2025-12-16 16:41:35: [dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+2025-12-16 16:41:37: [36m[INFO][0m 4:41:37 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:41:37: [36m[INFO][0m 4:41:37 p. m. - 🚀 INICIANDO BOT MULTIPLAY MULTIMARCA
+2025-12-16 16:41:37: [36m[INFO][0m 4:41:37 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:41:37: [36m[INFO][0m 4:41:37 p. m. - 🧠 IA activada
+2025-12-16 16:41:37: [36m[INFO][0m 4:41:37 p. m. - 📝 Historial activado
+2025-12-16 16:41:37: [36m[INFO][0m 4:41:37 p. m. - 🔔 Notificaciones activadas
+2025-12-16 16:41:37: [36m[INFO][0m 4:41:37 p. m. - 🔄 Recuperación ventas activada
+2025-12-16 16:41:37: [36m[INFO][0m 4:41:37 p. m. - ⏰ Auto-respuestas fuera horario activadas
+2025-12-16 16:41:37: [36m[INFO][0m 4:41:37 p. m. - 📊 Google Sheets preparado
+2025-12-16 16:41:37: [36m[INFO][0m 4:41:37 p. m. - 🔒 Rate limiting activado
+2025-12-16 16:41:37: [36m[INFO][0m 4:41:37 p. m. - 🏥 Health monitoring activado
+2025-12-16 16:41:37: [36m[INFO][0m 4:41:37 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:41:37: [36m[INFO][0m 4:41:37 p. m. - ⏳ Esperando código QR...
+2025-12-16 16:41:37: [36m[INFO][0m 4:41:37 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:41:40: [36m[INFO][0m 4:41:40 p. m. - ⏳ Cargando WhatsApp Web: 100%
+2025-12-16 16:41:40: [32m[SUCCESS][0m 4:41:40 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:41:40: [32m[SUCCESS][0m 4:41:40 p. m. - ✅ BOT MULTIPLAY INICIADO Y CONECTADO
+2025-12-16 16:41:40: [32m[SUCCESS][0m 4:41:40 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:41:40: [36m[INFO][0m 4:41:40 p. m. - Base de datos cargada {"clientes":1}
+2025-12-16 16:41:40: [36m[INFO][0m 4:41:40 p. m. - 💾 Base de datos: ✅ OK
+2025-12-16 16:41:40: [32m[SUCCESS][0m 4:41:40 p. m. - Google Sheets conectado exitosamente
+2025-12-16 16:41:40: [36m[INFO][0m 4:41:40 p. m. - 📊 Google Sheets: ✅ Conectado
+2025-12-16 16:41:40: [36m[INFO][0m 4:41:40 p. m. - 🔍 Validando productos...
+2025-12-16 16:41:40: [36m[INFO][0m 4:41:40 p. m. - ✅ Productos válidos: 27
+2025-12-16 16:41:40: [36m[INFO][0m 4:41:40 p. m. - 👥 Clientes registrados: 1
+2025-12-16 16:41:40: [36m[INFO][0m 4:41:40 p. m. - 📦 Total compras: 5
+2025-12-16 16:41:40: [36m[INFO][0m 4:41:40 p. m. - ✅ Confirmadas: 1
+2025-12-16 16:41:40: [36m[INFO][0m 4:41:40 p. m. - ⏳ Pendientes: 4
+2025-12-16 16:41:40: [36m[INFO][0m 4:41:40 p. m. - 💰 Ingresos totales: 13.000
+2025-12-16 16:41:40: [36m[INFO][0m 4:41:40 p. m. - 🔧 Productos disponibles: 27
+2025-12-16 16:41:40: [36m[INFO][0m 4:41:40 p. m. - 👑 Administradores: 1
+2025-12-16 16:41:40: [36m[INFO][0m 4:41:40 p. m. - ⏰ Horario: 8:00 - 22:00
+2025-12-16 16:41:40: [36m[INFO][0m 4:41:40 p. m. - 🌍 Ambiente: PRODUCTION
+2025-12-16 16:41:40: [32m[SUCCESS][0m 4:41:40 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:41:40: [32m[SUCCESS][0m 4:41:40 p. m. - 🚀 SISTEMA OPERATIVO AL 100%
+2025-12-16 16:41:40: [32m[SUCCESS][0m 4:41:40 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:42:00: [36m[INFO][0m 4:42:00 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Pendientes"}
+2025-12-16 16:42:10: [36m[INFO][0m 4:42:10 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Ayuda"}
+2025-12-16 16:42:15: [36m[INFO][0m 4:42:15 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Horario"}
+2025-12-16 16:42:18: [36m[INFO][0m 4:42:18 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Exportar"}
+2025-12-16 16:42:23: [36m[INFO][0m 4:42:23 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Health"}
+2025-12-16 16:46:10: [36m[INFO][0m 4:46:10 p. m. - 📩 Mensaje {"from":"573118661060@c....","texto":"hola"}
+2025-12-16 16:46:14: [36m[INFO][0m 4:46:14 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"hola"}
+2025-12-16 16:46:19: [36m[INFO][0m 4:46:19 p. m. - 📩 Mensaje {"from":"573118661060@c....","texto":"netflix"}
+2025-12-16 16:46:25: [36m[INFO][0m 4:46:25 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"netflix"}
+2025-12-16 16:46:33: [36m[INFO][0m 4:46:33 p. m. - 📩 Mensaje {"from":"573118661060@c....","texto":"si"}
+2025-12-16 16:46:34: [36m[INFO][0m 4:46:34 p. m. - 📩 Mensaje {"from":"573223001719@c....","texto":"si"}
+2025-12-16 16:46:38: [36m[INFO][0m 4:46:38 p. m. - Compra registrada {"cliente":"5731186610...","producto":"NETFLIX","confirmada":false}
+2025-12-16 16:46:39: [36m[INFO][0m 4:46:39 p. m. - Compra registrada {"cliente":"5732230017...","producto":"NETFLIX","confirmada":false}
+2025-12-16 16:46:52: [36m[INFO][0m 4:46:52 p. m. - 📸 Comprobante recibido {"from":"573118661060@c...."}
+2025-12-16 16:47:21: [36m[INFO][0m 4:47:21 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"CONFIRMAR 3118661060"}
+2025-12-16 16:47:21: [36m[INFO][0m 4:47:21 p. m. - Compra confirmada {"cliente":"5731186610...","producto":"NETFLIX"}
+2025-12-16 16:47:21: [32m[SUCCESS][0m 4:47:21 p. m. - Entrega confirmada {"cliente":"3118661060","producto":"Producto no identificado"}
+2025-12-16 16:47:33: [36m[INFO][0m 4:47:33 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Estadisticas"}
+2025-12-16 16:47:42: [36m[INFO][0m 4:47:42 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Pendientes"}
+2025-12-16 16:47:45: [36m[INFO][0m 4:47:45 p. m. - 📩 Mensaje {"from":"25057040543972@...","texto":"Health"}
+2025-12-16 16:48:14: [36m[INFO][0m 4:48:14 p. m. - 📸 Comprobante recibido {"from":"573223001719@c...."}
+2025-12-16 16:48:21: [36m[INFO][0m 4:48:21 p. m. - 📸 Comprobante recibido {"from":"573223001719@c...."}
+2025-12-16 16:53:33: [dotenv@17.2.3] injecting env (12) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+2025-12-16 16:53:33: [dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+2025-12-16 16:53:35: [36m[INFO][0m 4:53:35 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:53:35: [36m[INFO][0m 4:53:35 p. m. - 🚀 INICIANDO BOT MULTIPLAY MULTIMARCA
+2025-12-16 16:53:35: [36m[INFO][0m 4:53:35 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:53:35: [36m[INFO][0m 4:53:35 p. m. - 🧠 IA activada
+2025-12-16 16:53:35: [36m[INFO][0m 4:53:35 p. m. - 📝 Historial activado
+2025-12-16 16:53:35: [36m[INFO][0m 4:53:35 p. m. - 🔔 Notificaciones activadas
+2025-12-16 16:53:35: [36m[INFO][0m 4:53:35 p. m. - 🔄 Recuperación ventas activada
+2025-12-16 16:53:35: [36m[INFO][0m 4:53:35 p. m. - ⏰ Auto-respuestas fuera horario activadas
+2025-12-16 16:53:35: [36m[INFO][0m 4:53:35 p. m. - 📊 Google Sheets preparado
+2025-12-16 16:53:35: [36m[INFO][0m 4:53:35 p. m. - 🔒 Rate limiting activado
+2025-12-16 16:53:35: [36m[INFO][0m 4:53:35 p. m. - 🏥 Health monitoring activado
+2025-12-16 16:53:35: [36m[INFO][0m 4:53:35 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:53:35: [36m[INFO][0m 4:53:35 p. m. - ⏳ Esperando código QR...
+2025-12-16 16:53:35: [36m[INFO][0m 4:53:35 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:53:37: [36m[INFO][0m 4:53:37 p. m. - ⏳ Cargando WhatsApp Web: 100%
+2025-12-16 16:53:38: [32m[SUCCESS][0m 4:53:38 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:53:38: [32m[SUCCESS][0m 4:53:38 p. m. - ✅ BOT MULTIPLAY INICIADO Y CONECTADO
+2025-12-16 16:53:38: [32m[SUCCESS][0m 4:53:38 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:53:38: [36m[INFO][0m 4:53:38 p. m. - Base de datos cargada {"clientes":2}
+2025-12-16 16:53:38: [36m[INFO][0m 4:53:38 p. m. - 💾 Base de datos: ✅ OK
+2025-12-16 16:53:38: [32m[SUCCESS][0m 4:53:38 p. m. - Google Sheets conectado exitosamente
+2025-12-16 16:53:38: [36m[INFO][0m 4:53:38 p. m. - 📊 Google Sheets: ✅ Conectado
+2025-12-16 16:53:38: [36m[INFO][0m 4:53:38 p. m. - 🔍 Validando productos...
+2025-12-16 16:53:38: [36m[INFO][0m 4:53:38 p. m. - ✅ Productos válidos: 27
+2025-12-16 16:53:38: [36m[INFO][0m 4:53:38 p. m. - 👥 Clientes registrados: 2
+2025-12-16 16:53:38: [36m[INFO][0m 4:53:38 p. m. - 📦 Total compras: 7
+2025-12-16 16:53:38: [36m[INFO][0m 4:53:38 p. m. - ✅ Confirmadas: 2
+2025-12-16 16:53:38: [36m[INFO][0m 4:53:38 p. m. - ⏳ Pendientes: 5
+2025-12-16 16:53:38: [36m[INFO][0m 4:53:38 p. m. - 💰 Ingresos totales: 26.000
+2025-12-16 16:53:38: [36m[INFO][0m 4:53:38 p. m. - 🔧 Productos disponibles: 27
+2025-12-16 16:53:38: [36m[INFO][0m 4:53:38 p. m. - 👑 Administradores: 1
+2025-12-16 16:53:38: [36m[INFO][0m 4:53:38 p. m. - ⏰ Horario: 8:00 - 22:00
+2025-12-16 16:53:38: [36m[INFO][0m 4:53:38 p. m. - 🌍 Ambiente: PRODUCTION
+2025-12-16 16:53:38: [32m[SUCCESS][0m 4:53:38 p. m. - ══════════════════════════════════════════════════
+2025-12-16 16:53:38: [32m[SUCCESS][0m 4:53:38 p. m. - 🚀 SISTEMA OPERATIVO AL 100%
+2025-12-16 16:53:38: [32m[SUCCESS][0m 4:53:38 p. m. - ══════════════════════════════════════════════════

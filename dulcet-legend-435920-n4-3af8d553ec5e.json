@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "dulcet-legend-435920-n4",
+  "private_key_id": "3af8d553ec5e75aff18e796138942a2934e6586f",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCprhblRVk/CSQu\nmEfC/uPvfo65oUVKEToatJeZ7y0UPyScyzu19aln5MDaA/O6YZAW/EWSU+Jqgx5F\nZ8xxD9kUwxAY14xxKxhD5TDg4HFRZ/ex3Cvjp8xhUXT28uWgaxfHMRiUiXDmPwrn\nPNkjjvR4WEbDGsg2iLH1h3BfIc0W27KdQ8dMM53ms9mGnt5ed1FIbRi9UJ+5xpOx\nviHa51Ae9RqtzUV2yMFDIk57c6jhZR/0r33L3yd27jab2KDsMzKqJiMqnzLM1zAl\nxiaSdaNzZi+x1m/zK3vTKJuskaMSq5X69mJVC+Ln/5+Rk0VnXMAJm9E9A50TM9/T\nspTQHi0pAgMBAAECggEADYRovsZD5jOHWj5nnhtB44T+n/9e1pgRe8nl912ARvgC\nRcrjdHsP7i7BJcURlCgcS1Z4wN/VnlRYc6FBnkKr0Z16AW6fea78EYGXP5zlrh1l\nFDpU1T+bdqe/dIJUZG+Pnv7UZVXfJHqCdvooFq73XwRyS63tI/oHCkcqPqvhy5ee\nrZtvp5o0PI698Cz8t2g20L/W/Do4ysDLabompZ+Wg4S+NxUwShGdZxK2FDrcQY4/\nQcIwk+i/KulpxQK6ybKqvdOBW8ZGt/cXdmi5d1kez4NvmVEpArAkE70UBlQGEgk8\nb+Ca4IddjGFb+bStTeeCk0Y+2mr6AQAjusmKmk5S0QKBgQDuO17ysnsU/mUZ8V5U\nkNGkas0ZPDnw0J0NihykvYTVWnmS9YzXTFJyaXdsoc3d5cuS+FyKNpX2VhSi9imm\nbw++NCkZNKbrHMK13tG+kMEpqqitwEazf6MjqxVuRhrA1Br7ulL7/OyI78/DQI87\na7E02w0thtmh2lCPVrNWTMwpkQKBgQC2VdaSwh6VETo76AyvH5FgZiu1b2n6imym\nQ8w0FWxtPb48SJAwtrdUEb0EbyrUKZM454lIcZqb5eaqgcKT0LmkhtgQfKvz81bd\n82qPRFsyDzCfGaomPLeuA8UaOGaY4v9SjZ6WjnCuxIpV1OQkVbe96wP+9jqh1zL+\n2bHUxc0+GQKBgHhrTFAzRaHUAXi+l+b5GO8aCTgzSDpgyLI6WMYxAf7yb7eIJTwC\n2T3576LamvwKFv/gSK6Ybu8Ijf/dnCoDw5pqNUgHZEQ90nIqAi1ocCtGl2LUaSh8\nYRM7fGa0Svuje0w4349+RnXlekiAzqXDhtxnyV505nc4qjX6JkZ+JUjxAoGADBo6\neddErGROVzeZz+3qelmNwSc6A5U4jPinDzX00nNssxel6nXWSVA8GZU/ZIG18er8\nY8CWoI5r9xlRzvnluJPyt3Vu/GxEccr8YbIJ05LKiWTstEkHcBdz97+Sn8dBZztb\nMWcW96K4A+Zzli3SWlrFEyFI1wEvs1bDxPm0G9ECgYEA3S87+KT1xRFE4c4Z1gTR\nSfDnaWTBcB9WIsb3r9B7EwIThKVsuD9LWqqCq5KTg5Anj+jIXLncIOoSxn6iVuTk\nK9A/CCSGl8nv1rNv1LUXV3y7nO14Yv4eppIDimtfCB8o+x00/jQfVABRsyjWjaRM\ngH9D1iqQae+xb46LlV8qf7U=\n-----END PRIVATE KEY-----\n",
+  "client_email": "bot-whatsapp@dulcet-legend-435920-n4.iam.gserviceaccount.com",
+  "client_id": "100161310687436052468",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/bot-whatsapp%40dulcet-legend-435920-n4.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
